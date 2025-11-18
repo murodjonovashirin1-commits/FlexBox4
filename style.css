@@ -1,0 +1,82 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.big{
+    width: 1400px;
+    height: 850px;
+    color: black;
+    background-color: rgb(213, 212, 212);
+    margin: 0 auto;
+}
+    .tepa{
+     display: flex;
+     justify-content: space-evenly;
+     padding-top: 40px;
+    }
+    .title1{
+     width: 300px;
+     height: 250px;
+     background-color: white;   
+    }
+    .title2{
+     width: 300px;
+     height: 250px;
+     background-color: white;   
+    }
+    .title3{
+     width: 300px;
+     height: 250px;
+     background-color: white;
+    }
+    .title4{
+     width: 300px;
+     height: 250px;
+     background-color: white;   
+    }
+    .orta{
+     margin-top: 40px;
+     display: flex;
+     justify-content: space-evenly;
+    }
+    .title5{
+     width: 280px;
+     height: 230px;
+     background-color: white;
+    }
+    .title6{
+     width: 280px;
+     height: 230px;
+     background-color: white;
+    }
+    .title7{
+     width: 280px;
+     height: 230px;
+     background-color: white;
+    }
+    .title8{
+     width: 280px;
+     height: 230px;
+     background-color: white;
+    }
+    .past{
+     margin-top: 40px;
+     display: flex;
+     justify-content: space-evenly;
+    }
+    .title9{
+     width: 400px;
+     height: 200px;
+     background-color: white;
+    }
+    .title10{
+     width: 400px;
+     height: 200px;
+     background-color: white;
+    }
+    .title11{
+     width: 400px;
+     height: 200px;
+     background-color: white;
+    }
